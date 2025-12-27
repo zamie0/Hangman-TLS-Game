@@ -1,0 +1,5 @@
+{"Question":"Sign a CSR to produce a self-signed certificate by using our own ___ key","Answer":"Private"},
+{"Question":"What is the command-line tool in OpenSSL to generate a public/private key pair?","Answer":"genpkey"},    
+{"Question":"OPENSSL PKEY -IN CA.KEY-PUBOUT -OUT CA-PUB.KEY is to extract ___ Key","Answer":"Public"},    
+{"Question":"A private key is used to ___ a document","Answer":"Sign"},    
+{"Question":"What key is used to verify a digital signature?","Answer":"Public"}
